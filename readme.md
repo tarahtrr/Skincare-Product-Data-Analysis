@@ -8,7 +8,7 @@ The analysis focuses on understanding customer preferences, product performance,
 
 **Objective:** Increase Sociolla revenue by 10% through optimizing skincare trends and customer preferences.
 
-- **Tableau Link:** [Sociolla Data Visualization](https://public.tableau.com/app/profile/tarahatty.r/viz/Sociolla_17730477296150/Dashboard1?publish=yes)
+**Tableau Link:** [Sociolla Data Visualization](https://public.tableau.com/app/profile/tarahatty.r/viz/Sociolla_17730477296150/Dashboard1?publish=yes)
 
 ---
 
@@ -167,5 +167,3 @@ Top products with highest wishlist counts indicate high purchase potential:
 5. **Market Opportunity:** The treatment category represents the most promising segment for revenue growth and product development.
 
 ---
-
-## 🔧 Requirements
